@@ -1,0 +1,91 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 |  1 |       NEW |     READY |
+|                 0 |  1 |     READY |   RUNNING |
+|                10 |  2 |       NEW |     READY |
+|                20 |  3 |       NEW |     READY |
+|                30 |  4 |       NEW |     READY |
+|               300 |  1 |   RUNNING |TERMINATED |
+|               300 |  2 |     READY |   RUNNING |
+|               310 |  2 |   RUNNING |   WAITING |
+|               310 |  3 |     READY |   RUNNING |
+|               315 |  2 |   WAITING |     READY |
+|               315 |  3 |   RUNNING |     READY |
+|               315 |  2 |     READY |   RUNNING |
+|               325 |  2 |   RUNNING |   WAITING |
+|               325 |  3 |     READY |   RUNNING |
+|               330 |  3 |   RUNNING |   WAITING |
+|               330 |  2 |   WAITING |     READY |
+|               330 |  2 |     READY |   RUNNING |
+|               335 |  3 |   WAITING |     READY |
+|               340 |  2 |   RUNNING |   WAITING |
+|               340 |  3 |     READY |   RUNNING |
+|               345 |  2 |   WAITING |     READY |
+|               345 |  3 |   RUNNING |     READY |
+|               345 |  2 |     READY |   RUNNING |
+|               355 |  2 |   RUNNING |   WAITING |
+|               355 |  3 |     READY |   RUNNING |
+|               360 |  3 |   RUNNING |   WAITING |
+|               360 |  2 |   WAITING |     READY |
+|               360 |  2 |     READY |   RUNNING |
+|               365 |  3 |   WAITING |     READY |
+|               370 |  2 |   RUNNING |   WAITING |
+|               370 |  3 |     READY |   RUNNING |
+|               375 |  2 |   WAITING |     READY |
+|               375 |  3 |   RUNNING |     READY |
+|               375 |  2 |     READY |   RUNNING |
+|               385 |  2 |   RUNNING |   WAITING |
+|               385 |  3 |     READY |   RUNNING |
+|               390 |  3 |   RUNNING |   WAITING |
+|               390 |  2 |   WAITING |     READY |
+|               390 |  2 |     READY |   RUNNING |
+|               395 |  3 |   WAITING |     READY |
+|               400 |  2 |   RUNNING |   WAITING |
+|               400 |  3 |     READY |   RUNNING |
+|               405 |  2 |   WAITING |     READY |
+|               405 |  3 |   RUNNING |     READY |
+|               405 |  2 |     READY |   RUNNING |
+|               415 |  2 |   RUNNING |TERMINATED |
+|               415 |  3 |     READY |   RUNNING |
+|               420 |  3 |   RUNNING |   WAITING |
+|               420 |  4 |     READY |   RUNNING |
+|               425 |  3 |   WAITING |     READY |
+|               425 |  4 |   RUNNING |     READY |
+|               425 |  3 |     READY |   RUNNING |
+|               435 |  3 |   RUNNING |   WAITING |
+|               435 |  4 |     READY |   RUNNING |
+|               440 |  4 |   RUNNING |   WAITING |
+|               440 |  3 |   WAITING |     READY |
+|               440 |  3 |     READY |   RUNNING |
+|               445 |  4 |   WAITING |     READY |
+|               450 |  3 |   RUNNING |   WAITING |
+|               450 |  4 |     READY |   RUNNING |
+|               455 |  3 |   WAITING |     READY |
+|               455 |  4 |   RUNNING |     READY |
+|               455 |  3 |     READY |   RUNNING |
+|               465 |  3 |   RUNNING |   WAITING |
+|               465 |  4 |     READY |   RUNNING |
+|               470 |  4 |   RUNNING |   WAITING |
+|               470 |  3 |   WAITING |     READY |
+|               470 |  3 |     READY |   RUNNING |
+|               475 |  4 |   WAITING |     READY |
+|               480 |  3 |   RUNNING |TERMINATED |
+|               480 |  4 |     READY |   RUNNING |
+|               490 |  4 |   RUNNING |   WAITING |
+|               495 |  4 |   WAITING |     READY |
+|               495 |  4 |     READY |   RUNNING |
+|               505 |  4 |   RUNNING |   WAITING |
+|               510 |  4 |   WAITING |     READY |
+|               510 |  4 |     READY |   RUNNING |
+|               520 |  4 |   RUNNING |   WAITING |
+|               525 |  4 |   WAITING |     READY |
+|               525 |  4 |     READY |   RUNNING |
+|               535 |  4 |   RUNNING |   WAITING |
+|               540 |  4 |   WAITING |     READY |
+|               540 |  4 |     READY |   RUNNING |
+|               550 |  4 |   RUNNING |   WAITING |
+|               555 |  4 |   WAITING |     READY |
+|               555 |  4 |     READY |   RUNNING |
+|               565 |  4 |   RUNNING |TERMINATED |
++------------------------------------------------+

@@ -1,0 +1,22 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 | 10 |       NEW |     READY |
+|                 0 | 11 |       NEW |     READY |
+|                 0 | 10 |     READY |   RUNNING |
+|                50 | 10 |   RUNNING |   WAITING |
+|                50 | 11 |     READY |   RUNNING |
+|                60 | 10 |   WAITING |     READY |
+|               300 | 11 |   RUNNING |TERMINATED |
+|               300 | 10 |     READY |   RUNNING |
+|               350 | 10 |   RUNNING |   WAITING |
+|               360 | 10 |   WAITING |     READY |
+|               360 | 10 |     READY |   RUNNING |
+|               410 | 10 |   RUNNING |   WAITING |
+|               420 | 10 |   WAITING |     READY |
+|               420 | 10 |     READY |   RUNNING |
+|               470 | 10 |   RUNNING |   WAITING |
+|               480 | 10 |   WAITING |     READY |
+|               480 | 10 |     READY |   RUNNING |
+|               530 | 10 |   RUNNING |TERMINATED |
++------------------------------------------------+

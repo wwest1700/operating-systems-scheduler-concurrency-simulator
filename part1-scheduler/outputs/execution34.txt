@@ -1,0 +1,36 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 |  1 |       NEW |     READY |
+|                 0 |  2 |       NEW |     READY |
+|                 0 |  3 |       NEW |     READY |
+|                 0 |  4 |       NEW |     READY |
+|                 0 | 99 |       NEW |     READY |
+|                 0 |  5 |       NEW |     READY |
+|                 0 |  5 |     READY |NOT_ASSIGNED |
+|                 0 | 99 |     READY |   RUNNING |
+|               100 | 99 |   RUNNING |     READY |
+|               100 | 99 |     READY |   RUNNING |
+|               200 | 99 |   RUNNING |TERMINATED |
+|               200 |  5 |NOT_ASSIGNED |     READY |
+|               200 |  5 |     READY |   RUNNING |
+|               300 |  5 |   RUNNING |     READY |
+|               300 |  5 |     READY |   RUNNING |
+|               320 |  5 |   RUNNING |TERMINATED |
+|               320 |  4 |     READY |   RUNNING |
+|               420 |  4 |   RUNNING |     READY |
+|               420 |  4 |     READY |   RUNNING |
+|               440 |  4 |   RUNNING |TERMINATED |
+|               440 |  3 |     READY |   RUNNING |
+|               540 |  3 |   RUNNING |     READY |
+|               540 |  3 |     READY |   RUNNING |
+|               560 |  3 |   RUNNING |TERMINATED |
+|               560 |  2 |     READY |   RUNNING |
+|               660 |  2 |   RUNNING |     READY |
+|               660 |  2 |     READY |   RUNNING |
+|               680 |  2 |   RUNNING |TERMINATED |
+|               680 |  1 |     READY |   RUNNING |
+|               780 |  1 |   RUNNING |     READY |
+|               780 |  1 |     READY |   RUNNING |
+|               800 |  1 |   RUNNING |TERMINATED |
++------------------------------------------------+

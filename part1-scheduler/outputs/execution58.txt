@@ -1,0 +1,36 @@
++------------------------------------------------+
+|Time of Transition |PID | Old State | New State |
++------------------------------------------------+
+|                 0 | 10 |       NEW |     READY |
+|                 0 | 10 |     READY |   RUNNING |
+|                40 |  1 |       NEW |     READY |
+|                40 | 10 |   RUNNING |     READY |
+|                40 |  1 |     READY |   RUNNING |
+|                60 |  2 |       NEW |     READY |
+|               120 |  1 |   RUNNING |TERMINATED |
+|               120 |  2 |     READY |   RUNNING |
+|               240 |  2 |   RUNNING |TERMINATED |
+|               240 | 10 |     READY |   RUNNING |
+|               250 | 10 |   RUNNING |   WAITING |
+|               270 | 10 |   WAITING |     READY |
+|               270 | 10 |     READY |   RUNNING |
+|               320 | 10 |   RUNNING |   WAITING |
+|               340 | 10 |   WAITING |     READY |
+|               340 | 10 |     READY |   RUNNING |
+|               390 | 10 |   RUNNING |   WAITING |
+|               410 | 10 |   WAITING |     READY |
+|               410 | 10 |     READY |   RUNNING |
+|               460 | 10 |   RUNNING |   WAITING |
+|               480 | 10 |   WAITING |     READY |
+|               480 | 10 |     READY |   RUNNING |
+|               530 | 10 |   RUNNING |   WAITING |
+|               550 | 10 |   WAITING |     READY |
+|               550 | 10 |     READY |   RUNNING |
+|               600 | 10 |   RUNNING |   WAITING |
+|               620 | 10 |   WAITING |     READY |
+|               620 | 10 |     READY |   RUNNING |
+|               670 | 10 |   RUNNING |   WAITING |
+|               690 | 10 |   WAITING |     READY |
+|               690 | 10 |     READY |   RUNNING |
+|               740 | 10 |   RUNNING |TERMINATED |
++------------------------------------------------+
